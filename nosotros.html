@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Principal - Diseño en Z (Zig-zag)</title>
+  <link rel="stylesheet" href="css/nosostrostyles.css">
+</head>
+<body>
+
+  <!-- 1. Parte superior de la Z: Logo a la izquierda -> Menú/Acción a la derecha -->
+ <header class="navbar">
+    <div class="container nav-content">
+      <div class="nav-logos">
+        <img src="fotos/logo lara.png" alt="Logo Lara" class="logo-lara">
+        <img src="fotos/lara 2.1.png" alt="Logo Institucional">
+        <img src="fotos/m.png" alt="Logo" class="logom">
+        <img src="fotos/iribarrens-removebg-preview.png" alt="Logo" class="logom">
+      </div>
+      
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" >Inicio</a></li>
+          <li><a href="servicios.html" >Servicios</a></li>
+          <li><a href="nosotros.html" class="nosotros">Nosotros</a></li>
+          <li><a href="contactos.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Diagonal y base de la Z: Mensaje principal + Imagen -> Botón de acción -->
+    <section class="z-hero">
+      <div class="container z-row">
+        <div class="z-text">
+          <span class="eyebrow">Atención y Gestión</span>
+          <h1>Mision, Vision y valores de la institucion</h1>
+          <p>
+            Es importante agregar, que, la Jefatura Civil de la Parroquia Unión tiene como misión proporcionar servicios legales, expedición de permisos y asesorías jurídicas integrales a los ciudadanos, garantizando el cumplimiento de la ley y la seguridad a través de la coordinación con los cuerpos policiales. Su visión se proyecta hacia la optimización constante de la atención ciudadana, buscando mejorar la calidad de vida de la comunidad mediante procesos eficientes y transparentes. El accionar de la institución se fundamenta en valores de responsabilidad, respeto y compromiso social, orientando sus objetivos estratégicos hacia la modernización de la infraestructura y la implementación de soluciones tecnológicas que fortalezcan la gestión de los trámites administrativos.
+          </p>
+          <a href="servicios.html" class="btn-primary">Explorar servicios →</a>
+        </div>
+
+        <div class="z-media">
+          <img src="fotos/H2.png" alt="Equipo de atención y gestión">
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Continuación en Zig-zag: Imagen a la izquierda -> Texto a la derecha -->
+    <section class="z-section alt-bg">
+      <div class="container z-row z-reverse">
+        <div class="z-media">
+          <img src="fotos/H1.png" alt="Revisión de documentos y requisitos">
+        </div>
+
+        <div class="z-text">
+          <h2>Nuestro Recorrido</h2>
+          <p>
+            Conoce nuestra historia y descubre como logramos todo lo que somos hoy.
+          </p>
+          <a href="pdf y mas/Reseña Histórica - Parroquia Unión.pdf" class="btn-outline">Ver História</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Cierre en Zig-zag: Texto a la izquierda -> Imagen a la derecha -->
+    <section class="z-section">
+      <div class="container z-row">
+        <div class="z-text">
+          <h2>Horarios y ubicación accesible</h2>
+          <h5>
+            HORARIOS DE ATENCION: 
+          </h5>
+          <p>Lunes a Viernes: 8:00AM – 12:00PM</p>
+          <a href="https://maps.app.goo.gl/xjTpCLg1U6Z1tAhd9" class="btn-primary"><p>Cómo llegar</p></a>
+        </div>
+
+        <div class="z-media">
+          <img src="fotos/ubicacion.png" alt="Oficina y atención al público">
+        </div>
+      </div>
+    </section>
+  </main>
+<footer class="footer-custom">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-6">
+          <h6 class="titulo-pie">Jefatura Civil - Parroquia Unión</h6>
+          <p>Atención e Información Ciudadana - Barquisimeto, Estado Lara</p>
+        </div>
+        
+        <div class="col-md-4 contactos-pie">
+         <li><a href="https://www.instagram.com/jefaturac.union?utm_source=ig_web_button_share_sheet&gwpx=ZDNlZDc0MzIxNw=="><p>@jefaturac.union</p></a></li> 
+        </div>
+
+        <div class="col-md-2 contactos-pie">
+          <p>+58 426-7537692</p>
+        </div>
+      </div>
+
+      <hr class="footer-separador">
+      <p class="footer-copy">© 2026 Jefatura Civil Parroquia Unión</p>
+    </div>
+  </footer>
+</body>
+</html>
